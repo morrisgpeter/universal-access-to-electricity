@@ -1,72 +1,27 @@
-# universal-access-to-electricity
+# Luz Para Todos: Universal Access to Electricity in Brazil
 
-# Analysis of Brazilian program for universal access to electricity
+By [Peter Gonçalves Morris](https://github.com/morrisgpeter) and [Rubens José Teixeira Machado Neto](https://github.com/RubensMachado-Dev).
 
-Peter Gonçalves Morris | https://github.com/morrisgpeter<br>
-Rubens José Teixeira Machado Neto | https://github.com/RubensMachado-Dev<br> 
+**The North and Northeast accounted for 2.58 million of the 3.55 million household connections recorded in the analysis (72.7%).**
 
-The 2000 Brazilian Demographic Census revealed more than eleven million inhabitants living without electricity. The program Luz Para Todos was created to provide universal access to electrical power throughout Brazil, especially to rural populations needing this public service. This study aims to evaluate the success of this public policy, to see if its original target was achieved, as well as the distribution of funding. Results reveal that more than three and a half million households were connected to power grids and indicate that resources were predominantly allocated to the North and Northeast, regions with the highest underserved populations.
+![Five bars show household connections by region: Northeast 1,732,943; North 848,785; Southeast 510,023; Centre-West 242,894; South 215,991.](households-by-region.png)
 
-## Problem and Data
-![population without energy](https://user-images.githubusercontent.com/69020265/161004816-9ab17ed7-1bdd-4632-bd82-679995ffd2b8.png)
+*Source: June 2021 Ministry of Mines and Energy data extract, aggregated in the project notebook.*
 
-<ul>
-  <li>Choosing the Brazilian universal access to electricity program</li>
-  <ul>
-    <li>social problem - 11 million people;</li>
-    <li>costs billions of dollars;</li>
-    <li>period covered 2004 to 2020.</li>
-  </ul>
-<li>Data:</li>
-  <ul>
-    <li>households connected to power grids and </li>
-    <li>funding - Ministry of Mines and Energy;</li>
-    <li>2000 & 2010 demographic census.</li>
-  </ul>
-<li>Objectives:</li>
-  <ul>
-    <li>when initial goals established were reached;</li>
-    <li>where the resources came from;</li>
-    <li>country, regions and states stats;</li>
-    <li>compare program results with 2010 census</li>
-  </ul>
-</ul>
+## What we investigated
 
-## Methods
-![development environment](https://user-images.githubusercontent.com/69020265/161003416-9e6f99a3-6f4a-4887-9a7c-87ae529511cc.png)
-<ul>
-<li>Data cleanup and selection;</li>
-<li>Data aggregation (population.csv, lpt1.csv and lpt2.csv);</li>
-<li>Data analysis (list, interquartile range, groupby and table);</li>
-<li>Data visualization (boxplot, lines, pizza, bar and heat map);</li>
-<li>Tools :</li>
-  <ul>
-  <li>database - .CSV </li>
-  <li>development environment - Google Colab</li>
-  <li>programming language - Python </li>
-  <li>dataframe - Pandas</li>
-  <li>data manipulation - Numpy</li>
-  <li>displaying graphs and map representation – Geopandas , Matplotlib and Seaborn.</li>
-  <li>documentation - Overleaf LaTex</li>
-  </ul>
-</ul>
+Brazil’s 2000 census found that more than 11 million people lived without electricity. The Luz Para Todos programme was launched to expand access, particularly in rural areas. We examined where the programme connected households, how its results compared with its initial targets, and how funding was distributed.
 
-## Results and Conclusions
-![household year](https://user-images.githubusercontent.com/69020265/161005663-6fcf7a2f-5df2-479d-99e8-a3ed2e53275d.png)
+## How we analysed the data
 
-![household country](https://user-images.githubusercontent.com/69020265/161005804-6a41515e-d883-47de-ac86-1a5875a3eb25.png)
+We cleaned and aggregated Ministry of Mines and Energy records on connections and funding, and used the 2000 and 2010 demographic censuses for context. The analysis uses Python, pandas, GeoPandas, Matplotlib and Seaborn.
 
-<ul>
-  <li>2000 - 11 million of 169 million without electricity ;</li>
-  <li>2.6 million households connected up to 2010;</li>
-  <li>2010 - 2.7 million of 190 million without electricity;</li>
-  <li>Northeast and North Regions were prioritized;</li>
-  <li>States of Bahia, Para and Maranhão had more households connected;</li>
-  <li>2020 demographic census has been postponed; </li>
-  <li>3,550,636 households connected to power grid;</li>
-  <li>BRL 21.8B cost, approximately USD 3.99B;</li>
-  <li>Future analysis, aggregating new data may generate predictive models and new goals.</li>
-</ul>
+- [View the analysis notebook](Codigo_Luz_para_Todos_Peter_e_Rubens.ipynb)
+- [Ministry of Mines and Energy data archive](https://www.gov.br/mme/pt-br/acesso-a-informacao/dados-abertos/arquivos-dados-abertos/pda-2021)
 
-![without electricity](https://user-images.githubusercontent.com/69020265/161006578-5f52e61e-5708-4585-9258-a3324b059bdf.png)
+The notebook uses Google Colab and still points to the original Google Drive input paths. Those paths need to be updated before it can be run with a different copy of the data.
 
+## Additional figures from the original study
+
+- [Household connections by year](https://user-images.githubusercontent.com/69020265/161005663-6fcf7a2f-5df2-479d-99e8-a3ed2e53275d.png)
+- [Household connections by state](https://user-images.githubusercontent.com/69020265/161005804-6a41515e-d883-47de-ac86-1a5875a3eb25.png)
